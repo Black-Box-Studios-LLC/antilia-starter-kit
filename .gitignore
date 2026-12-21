@@ -1,0 +1,15 @@
+# secrets: never commit keys or recovery codes
+.env
+.env.*
+*key*.json
+*keys*.json
+identity.json
+agent-key.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# local scratch
+*.log
